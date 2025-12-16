@@ -1,0 +1,30 @@
+.main{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+   
+}
+
+label{
+    margin-top: 20px;
+
+    
+    
+}
+#but{
+    margin-top: 40px;
+    color: white;
+    background-color: black;
+    height: 40px;
+    width: 120px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+input{
+    cursor: pointer;
+    text-align: right;
+    
+}
+.choices{
+    margin-top: 50px;
+}

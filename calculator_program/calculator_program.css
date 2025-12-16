@@ -1,0 +1,38 @@
+body{
+    display: grid;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background:linear-gradient(blue,black,#667eea ,#764ba2);
+}
+.main{
+        background:linear-gradient(135deg,#667eea ,#764ba2);
+        height: 300px;
+        width: 200px;
+        border-radius: 5px;
+
+}
+.display{
+    height: 50px;
+    width: 98%;
+    border-radius: 5px;
+    border: none;
+    background-color: black;
+    color: white;
+    font-size: 30px;
+    text-align: right;
+ 
+}
+button{
+    color: white;
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border: none;
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    font-weight: bolder;
+    font-size: 16px;
+    cursor: pointer;
+
+}

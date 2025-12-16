@@ -1,0 +1,29 @@
+*{
+    font-weight: bolder;
+}
+body{
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    display: grid;
+    background: linear-gradient(120deg, blue,red,white);
+}
+.imgs{
+    display: flex;
+    cursor: pointer;
+}
+img{
+    margin-right: 10px;
+    margin-left: 10px;
+    border-radius: 100%;
+    height: 70px;
+    width: 70px;
+    border: solid 10px black ;
+}
+.resultDev{
+    margin-top: -20px;
+}
+.computerDev{
+    margin-bottom: -40px;
+}

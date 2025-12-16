@@ -1,0 +1,21 @@
+body{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+#but{
+    color: white;
+    background-color: black;
+    height: 30px;
+    width: 100px;
+    cursor: pointer;
+}
+
+img{
+    height: 100px;
+    width: 100px;
+    display: none;
+    margin-left: 50%;
+    text-align: center;
+}

@@ -1,0 +1,34 @@
+body{
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background: linear-gradient(123deg,blue,red,lightgreen);
+}
+button{
+    background-color: black;
+    color: white;
+    height: 50px;
+    width: 50px;
+    border: none;
+    cursor: pointer;
+    font-size: 25px;
+}
+.back{
+    margin-right: 20px;
+}
+.forward{
+    margin-left: 20px;
+}
+img{
+    height: 300px;
+    display: none;
+    width: 500px;
+}
+.car1{
+    display: block;
+}
+button:hover{
+    background-color: white;
+    color: black;
+}

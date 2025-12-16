@@ -1,0 +1,45 @@
+body{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    display: grid;
+    height: 100vh;
+    background:linear-gradient(135deg,#667eea ,#764ba2);
+}
+
+.timer{
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    height: 150px;
+    width: 250px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    display: grid;
+    border-radius: 10px;
+}
+
+button{
+    color: white;
+    height: 30px;
+    width: 70px;
+    cursor: pointer;
+    border: none;
+    border-radius: 3px;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+.buttons{
+    display: flex;
+}
+#start{
+    background-color: green;
+    
+}
+#stop{
+    background-color: red;
+
+}
+#reset{
+    background-color: aqua;
+}

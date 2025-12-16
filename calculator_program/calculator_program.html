@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="calculator_program.css">
+    <title>Calculator</title>
+</head>
+<body>
+    <div class="main">
+        <input type="text" class="display" placeholder="0">
+        <table class="table">
+        <tr>
+            <td><button onclick="numbers('(')">(</button></td>
+            <td><button onclick="numbers('%')">%</button></td>
+            <td><button onclick="oneClear()">&#10060;</button></td>
+            <td><button onclick="fullClear()">C</button></td>
+         </tr>
+        <tr>
+            <td><button onclick="numbers('+')">&plus;</button></td>
+            <td><button onclick="numbers('7')">7</button></td>
+            <td><button onclick="numbers('8')">8</button></td>
+            <td><button onclick="numbers('9')">9</button></td>
+         </tr>
+        <tr>
+            <td><button onclick="numbers('-')">&minus;</button></td>
+            <td><button onclick="numbers('4')">4</button></td>
+            <td><button onclick="numbers('5')">5</button></td>
+            <td><button onclick="numbers('6')">6</button></td>
+         </tr>
+        <tr>
+            <td><button onclick="numbers('*')">&times;</button></td>
+            <td><button onclick="numbers('1')">1</button></td>
+            <td><button onclick="numbers('2')">2</button></td>
+            <td><button onclick="numbers('3')">3</button></td>
+         </tr>
+        <tr>
+            <td><button onclick="numbers('/')">&divide;</button></td>
+            <td><button onclick="numbers('0')">0</button></td>
+            <td><button onclick="numbers('.')">.</button></td>
+            <td><button onclick="calculator()">=</button></td>
+         </tr>
+
+        </table>
+    </div>
+</body>
+<script src="calculator_program.js"></script>
+</html>

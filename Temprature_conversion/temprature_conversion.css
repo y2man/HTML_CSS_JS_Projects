@@ -1,0 +1,27 @@
+body{
+        justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 100vh;
+
+}
+.main{
+    height: 300px;
+    width: 240px;
+    background-color: rgb(185, 173, 173);
+    border-radius: 5px;
+    text-align: center;
+
+
+}
+
+#but{
+    width: 100px;
+    height: 30px;
+    color: white;
+    cursor: pointer;
+    background-color: black;
+}
+input{
+    cursor: pointer;
+}
